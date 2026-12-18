@@ -7,3 +7,4 @@
 
 3.[Practica introduccion a linux](3.md)
 
+4.[Instalación rocky linux y descarga de paquetes](4.md)
